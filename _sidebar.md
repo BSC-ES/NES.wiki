@@ -8,7 +8,6 @@
   - [Data operations](Data_Operations)
   - [Metadata and geometry](Metadata_and_Geometry)
   - [MBTiles](MBTiles)
-  - [Training material](Trainings)
   - [Change log](https://github.com/BSC-ES/NES/blob/releases/CHANGELOG.md)
 - Command-line tools
   - [Check NaN and Inf](CLI_checker)

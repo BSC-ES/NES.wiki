@@ -42,7 +42,6 @@ If an issue occurs, report it through the [source repository](https://github.com
 - [Source code](https://github.com/BSC-ES/NES)
 - [Python package](https://pypi.org/project/nes/)
 - [Change log](https://github.com/BSC-ES/NES/blob/releases/CHANGELOG.md)
-- [Training material](Trainings)
 
 ## Contact persons
 
