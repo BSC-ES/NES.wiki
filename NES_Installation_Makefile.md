@@ -29,7 +29,7 @@ Use the module versions provided by your cluster if these are unavailable.
 ## 2. Clone the repository
 
 ```bash
-git clone https://earth.bsc.es/gitlab/es/nes.git NES
+git clone https://github.com/BSC-ES/NES.git NES
 cd NES
 ```
 

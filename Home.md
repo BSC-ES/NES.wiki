@@ -29,19 +29,19 @@ The [user guide](UserGuide) describes these workflows and the available command-
 
 ## Availability
 
-NES is distributed under the **Apache License 2.0**. See the [LICENSE](https://earth.bsc.es/gitlab/es/nes/-/blob/master/LICENSE) in the source repository.
+NES is distributed under the **Apache License 2.0**. See the [LICENSE](https://github.com/BSC-ES/NES/blob/releases/LICENSE) in the source repository.
 
 The [installation guide](NES_Installation_Makefile) describes the MPI-enabled environment provided by the project Makefile.
 
 ## Support
 
-If an issue occurs, report it through the [source repository](https://earth.bsc.es/gitlab/es/nes), including the NES version, command or script, MPI process count and relevant error output.
+If an issue occurs, report it through the [source repository](https://github.com/BSC-ES/NES), including the NES version, command or script, MPI process count and relevant error output.
 
 ## Resources
 
-- [Source code](https://earth.bsc.es/gitlab/es/nes)
+- [Source code](https://github.com/BSC-ES/NES)
 - [Python package](https://pypi.org/project/nes/)
-- [Change log](https://earth.bsc.es/gitlab/es/nes/-/blob/master/CHANGELOG.md)
+- [Change log](https://github.com/BSC-ES/NES/blob/releases/CHANGELOG.md)
 - [Training material](Trainings)
 
 ## Contact persons

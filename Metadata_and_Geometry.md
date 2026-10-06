@@ -9,7 +9,7 @@
 
 ## Time and vertical metadata
 
-`sel_time(timestamp, inplace=True)` selects a single datetime value from loaded data. Use `inplace=False` for a separate object. For broader selections see the [selection tutorial](https://nbviewer.org/urls/gitlab.earth.bsc.es/es/nes/-/wikis/tutorial_6.2.Selecting.ipynb).
+`sel_time(timestamp, inplace=True)` selects a single datetime value from loaded data. Use `inplace=False` for a separate object. For broader selections see the [selection tutorial](https://raw.githubusercontent.com/wiki/BSC-ES/NES/tutorial_6.2.Selecting.ipynb).
 
 `set_climatology(True)` marks a climatological dataset; `get_climatology()` reads the flag. `set_time_resolution` accepts second(s), minute(s), hour(s) and day(s). These setters describe metadata; they do not resample the data.
 

@@ -9,7 +9,7 @@
   - [Metadata and geometry](Metadata_and_Geometry)
   - [MBTiles](MBTiles)
   - [Training material](Trainings)
-  - [Change log](https://earth.bsc.es/gitlab/es/nes/-/blob/master/CHANGELOG.md)
+  - [Change log](https://github.com/BSC-ES/NES/blob/releases/CHANGELOG.md)
 - Command-line tools
   - [Check NaN and Inf](CLI_checker)
   - [Check minimum and maximum](CLI_var_min_max)

@@ -21,4 +21,4 @@ Reading/creation accepts `comm` (default MPI.COMM_WORLD), `parallel_method` (`X`
 
 `concatenate_netcdfs` combines variables from files for the same period; it is not time-series concatenation. See [FAQ](FAQ) for a complete example.
 
-`from_shapefile(path, method=..., parallel_method=..., **grid_parameters)` creates a grid and uses a spatial join to add shapefile data. Pass the same projection parameters as `create_nes`; see [spatial join tutorial](https://nbviewer.org/urls/gitlab.earth.bsc.es/es/nes/-/wikis/tutorial_5.2.Spatial_Join.ipynb).
+`from_shapefile(path, method=..., parallel_method=..., **grid_parameters)` creates a grid and uses a spatial join to add shapefile data. Pass the same projection parameters as `create_nes`; see [spatial join tutorial](https://raw.githubusercontent.com/wiki/BSC-ES/NES/tutorial_5.2.Spatial_Join.ipynb).

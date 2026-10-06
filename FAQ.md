@@ -1,6 +1,6 @@
 # NES FAQ
 
-If you encounter any error, please check the FAQ. For other problems, you can create an issue in GitLab or contact us directly.
+If you encounter any error, please check the FAQ. For other problems, you can create an issue on [GitHub](https://github.com/BSC-ES/NES/issues) or contact us directly.
 
 ## What to do if mpi4py fails to install?
 
