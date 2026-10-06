@@ -17,7 +17,7 @@ dataset.close()
 
 `sum_axis(axis="Z")` modifies loaded data in place and retains a size-one dimension. T updates time and time bounds; Z updates levels. Reduction over the axis used for MPI decomposition is rejected. Prefer T or Z for a dataset you intend to write with consistent time/level metadata.
 
-`last_time_step()` retains the final data slice, but sets its time coordinate to midnight of the first full timestamp. It rejects T decomposition. Use this operation only when that daily-label convention is intended. `daily_statistic` and `rolling_mean` are illustrated in the [statistics tutorial](https://raw.githubusercontent.com/wiki/BSC-ES/NES/tutorial_3.1.Statistics.ipynb).
+`last_time_step()` retains the final data slice, but sets its time coordinate to midnight of the first full timestamp. It rejects T decomposition. Use this operation only when that daily-label convention is intended. `daily_statistic` and `rolling_mean` are illustrated in the [statistics tutorial](https://nbviewer.org/urls/raw.githubusercontent.com:443/wiki/BSC-ES/NES/tutorial_3.1.Statistics.ipynb).
 
 ## Grid and data transformations
 

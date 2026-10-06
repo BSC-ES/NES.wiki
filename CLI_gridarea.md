@@ -13,4 +13,4 @@ nes gridarea -f input.nc -o with_area.nc
 
 If `-o` is omitted, the command writes to the input path and overwrites the input. Use a separate output to retain the original. The command loads the variables and calls `calculate_grid_area(overwrite=True)`. Point datasets cannot generate polygon spatial bounds.
 
-See the [grid area tutorial](https://raw.githubusercontent.com/wiki/BSC-ES/NES/tutorial_5.4.Calculate_Grid_Cell_Area.ipynb).
+See the [grid area tutorial](https://nbviewer.org/urls/raw.githubusercontent.com:443/wiki/BSC-ES/NES/tutorial_5.4.Calculate_Grid_Cell_Area.ipynb).

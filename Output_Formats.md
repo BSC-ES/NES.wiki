@@ -32,7 +32,7 @@ For the native writer, `parallel_io_mode="independent"` (default) uses independe
 
 ## Incremental writing
 
-Use `keep_open=True`, populate the timestep data, call `append_time_step_data(i_time)` and finally `close()`. See the [write-by-timestep tutorial](https://raw.githubusercontent.com/wiki/BSC-ES/NES/tutorial_6.4.Write_By_Timestep.ipynb) for data preparation.
+Use `keep_open=True`, populate the timestep data, call `append_time_step_data(i_time)` and finally `close()`. See the [write-by-timestep tutorial](https://nbviewer.org/urls/raw.githubusercontent.com:443/wiki/BSC-ES/NES/tutorial_6.4.Write_By_Timestep.ipynb) for data preparation.
 
 ```python
 # dataset already has the time axis, metadata and variables prepared
