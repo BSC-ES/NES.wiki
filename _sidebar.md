@@ -17,6 +17,7 @@
   - [Apply a mask](CLI_mask)
   - [Difference](CLI_diff)
   - [Percentage difference](CLI_diffper)
+  - [Variable totals](CLI_total)
   - [Grid cell area](CLI_gridarea)
   - [Export geometry](CLI_nc2geostructure)
   - [Export RLINE](CLI_nc2rline)

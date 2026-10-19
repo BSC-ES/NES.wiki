@@ -13,7 +13,7 @@ This guide groups the Python workflows and command-line utilities available in N
 
 The NES CLI allows you to run core operations such as reordering longitudes and checking data directly from the command line. Once NES is installed, the `nes` command becomes available in your terminal.
 
-The following commands are registered in NES 1.3.5:
+The following commands are registered in NES 1.3.7:
 
 | Command | Description |
 | --- | --- |
@@ -26,6 +26,7 @@ The following commands are registered in NES 1.3.5:
 | [`mask`](CLI_mask) | Compute the **applied mask** to a NetCDF file and write the result to a new NetCDF file. |
 | [`diff`](CLI_diff) | Compute signed differences: comparison minus baseline |
 | [`diffper`](CLI_diffper) | Compute percentage differences relative to a baseline |
+| [`total`](CLI_total) | Print global variable sums and their original units |
 | [`gridarea`](CLI_gridarea) | Calculate grid cell areas and write a NetCDF |
 | [`interpolate`](CLI_interpolate) | Experimental registration; current CLI handler is not operational |
 
