@@ -33,6 +33,17 @@ NES is distributed under the **Apache License 2.0**. See the [LICENSE](https://g
 
 The [installation guide](NES_Installation_Makefile) describes the MPI-enabled environment provided by the project Makefile.
 
+## How to cite
+
+If you use **NES** in your research, please cite the software release:
+
+```text
+Tena Medina, C., Gehlen, J., Rizza, L.,  Vilanova, A., & Piñero-Megías, C. (2026). 
+NES - NetCDF for Earth Science
+[Computer software]. Zenodo. 
+https://doi.org/10.5281/zenodo.24716145
+```
+
 ## Support
 
 If an issue occurs, report it through the [source repository](https://github.com/BSC-ES/NES), including the NES version, command or script, MPI process count and relevant error output.
