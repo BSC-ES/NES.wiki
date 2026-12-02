@@ -1,5 +1,10 @@
 # NES Wiki
 
+[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.24716144-blue)](https://doi.org/10.5281/zenodo.24716144)
+[![Latest release](https://img.shields.io/github/v/release/BSC-ES/NES?label=Latest%20release)](https://github.com/BSC-ES/NES/releases)
+[![PyPI version](https://img.shields.io/pypi/v/nes)](https://pypi.org/project/NES/)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+
 **NES (NetCDF for Earth Science)** is an open-source Python library developed at the Barcelona Supercomputing Center for reading, writing and processing Earth science datasets in serial and parallel.
 
 ## Table of Contents
@@ -29,7 +34,8 @@ The [user guide](UserGuide) describes these workflows and the available command-
 
 ## Availability
 
-NES is distributed under the **Apache License 2.0**. See the [LICENSE](https://github.com/BSC-ES/NES/blob/releases/LICENSE) in the source repository.
+- **License:** Apache License 2.0 ([LICENSE](https://github.com/BSC-ES/NES/blob/releases/LICENSE))
+- **Zenodo Concept DOI** (all versions): [10.5281/zenodo.24716144](https://doi.org/10.5281/zenodo.24716144)
 
 The [installation guide](NES_Installation_Makefile) describes the MPI-enabled environment provided by the project Makefile.
 
@@ -38,10 +44,9 @@ The [installation guide](NES_Installation_Makefile) describes the MPI-enabled en
 If you use **NES** in your research, please cite the software release:
 
 ```text
-Tena Medina, C., Gehlen, J., Rizza, L.,  Vilanova, A., & Piñero-Megías, C. (2026). 
-NES - NetCDF for Earth Science
-[Computer software]. Zenodo. 
-https://doi.org/10.5281/zenodo.24716145
+Tena Medina, C., Gehlen, J., Rizza, L., Vilanova, A., & Piñero-Megías, C. (2026).
+NES - NetCDF for Earth Science [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.24716144
 ```
 
 ## Support
